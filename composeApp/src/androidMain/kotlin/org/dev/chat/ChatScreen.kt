@@ -50,11 +50,13 @@ import kotlin_multiplatform_chat.composeapp.generated.resources.title_more
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import org.dev.chat.db.AppDatabase
+import org.dev.chat.db.model.ConverseModel
 import org.dev.chat.db.model.MessageModel
 import org.dev.chat.preferences.appPreferences
 import org.dev.chat.theme.AppColor
 import org.dev.chat.utils.ContactsData
 import org.dev.chat.utils.ContactsModel
+import org.dev.chat.utils.randomMessage
 import org.jetbrains.compose.resources.painterResource
 
 @Composable

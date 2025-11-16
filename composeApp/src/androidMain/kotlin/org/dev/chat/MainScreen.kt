@@ -91,7 +91,7 @@ fun AndroidMainNav(loginState: MutableState<Boolean>) {
         }
     ) { paddingValues ->
         NavHost(
-            modifier = padding(paddingValues),
+            modifier = Modifier.padding(paddingValues),
             navController = navController,
             startDestination = HomePage.Message.route
         ) {

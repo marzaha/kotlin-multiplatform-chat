@@ -55,7 +55,7 @@ fun MineScreen(navController: NavController) {
         userInfo.value = ContactsData.getContactsById(userId)
     }
 
-    Column(modifier = background(AppColor.gray_bg).fillMaxSize()) {
+    Column(modifier = Modifier.background(AppColor.gray_bg).fillMaxSize()) {
         TopAppBar(
             title = {
                 Text(

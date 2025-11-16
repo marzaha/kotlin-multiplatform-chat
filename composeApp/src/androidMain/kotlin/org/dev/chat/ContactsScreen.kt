@@ -30,6 +30,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
+import kotlin_multiplatform_chat.composeapp.generated.resources.Res
+import kotlin_multiplatform_chat.composeapp.generated.resources.icon_arrow
 import org.dev.chat.theme.AppColor
 import org.dev.chat.utils.ContactsData
 import org.dev.chat.utils.ContactsModel
@@ -55,7 +57,7 @@ fun ContactsScreen(onContactsItemClick: (ContactsModel) -> Unit) {
             contentColor = AppColor.white,
             backgroundColor = AppColor.blue
         )
-        LazyColumn(background(AppColor.white)) {
+        LazyColumn(Modifier.background(AppColor.white)) {
             itemsIndexed(contactsList.value) { index, itemData ->
                 ContactsListItem(itemData, onContactsItemClick)
                 Divider(color = AppColor.light_gray, thickness = 0.4f.dp)
